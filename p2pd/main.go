@@ -126,7 +126,7 @@ func main() {
 	var c config.Config
 	defaultCtx := context.Background() // context used for all streams opened by this daemon
 	opts := []libp2p.Option{
-		libp2p.UserAgent("p2pd/0.1"),
+		libp2p.UserAgent(p2pd.UserAgent()),
 		libp2p.DefaultTransports,
 	}
 
